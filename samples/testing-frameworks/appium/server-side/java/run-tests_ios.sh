@@ -42,9 +42,6 @@ appium -U ${UDID} --log-no-colors --log-timestamp
 ## Dependency installation
 mvn --quiet install -DskipTests
 
-# Make sure the akaze binaries have execution rights
-chmod -R +x lib/*
-
 ## Start test execution
 echo "Running tests ${TEST}${TEST_CASE}"
 # Remove `-Dtest=${TEST}${TEST_CASE}` to launch all tests in the project
@@ -53,7 +50,7 @@ mvn -Dtest=${TEST}${TEST_CASE} clean test
 
 ## Post-processing
 # JUnit results need to be available at root as "TEST-all.xml"
-ln -s target/reports/junit/TEST-${TEST}.xml TEST-all.xml
+mv target/reports/junit/TEST-${TEST}.xml TEST-all.xml
 
 # Make sure there's no pre-existing `screenshots` file blocking symbolic link creation
 rm -rf screenshots
