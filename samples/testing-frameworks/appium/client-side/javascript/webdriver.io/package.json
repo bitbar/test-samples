@@ -19,6 +19,9 @@
     "chai": "^5.1.2",
     "rimraf": "^5.0.10"
   },
+  "overrides": {
+    "fast-xml-parser": "^5.12.1"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/bitbar/test-samples.git"
