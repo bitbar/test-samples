@@ -5,11 +5,12 @@
   "author": "Marek Sierociński <marek.sierocinski@smartbear.com>",
   "license": "ISC",
   "scripts": {
-    "test": "npx wdio wdio.conf.js"
+    "test": "npx wdio wdio.conf.js",
+    "test:dependencies": "node --test test/dependency-compat.test.cjs"
   },
   "engines": {
     "npm": ">=10.5.0",
-    "node": ">=18.20.0"
+    "node": ">=20.18.1 <21 || >=22"
   },
   "dependencies": {
     "@wdio/cli": "^9.8.0",
@@ -17,13 +18,18 @@
     "@wdio/mocha-framework": "^9.7.3",
     "@wdio/spec-reporter": "^9.8.0",
     "chai": "^5.1.2",
+    "js-yaml": "^4.3.2",
     "rimraf": "^5.0.10"
-  },
-  "overrides": {
-    "fast-xml-parser": "^5.12.1"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/bitbar/test-samples.git"
+  },
+  "overrides": {
+    "deepmerge-ts": "8.0.0",
+    "undici": "7.30.1",
+    "basic-ftp": "6.2.4",
+    "glob@^10": "14.0.6",
+    "fast-xml-parser": "^5.12.1"
   }
 }
