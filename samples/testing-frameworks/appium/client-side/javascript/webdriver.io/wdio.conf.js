@@ -22,7 +22,7 @@ exports.config = {
     ],
 
     protocol: 'https',
-    hostname: 'appium.bitbar.com',
+    hostname: 'appiumstaging.bitbar.com',
     port: 443,
     path:  '/wd/hub',
 
@@ -35,10 +35,10 @@ exports.config = {
       "appium:automationName": "uiautomator2",
       "bitbar:options": {
         apiKey: apiKey,
-        device: "Google Pixel 3a Android 12",
+        device: "HMD Global Nokia X20",
         app:  appId,
-        project: "WebdriverIO_Example_Android",
-        testrun: "TestRun_Android"
+        project: "21425 WebdriverIO_Example_Android",
+        testrun: "21425 TestRun_Android"
       }
     }],
 
