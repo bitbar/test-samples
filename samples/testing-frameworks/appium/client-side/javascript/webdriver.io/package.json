@@ -30,6 +30,7 @@
     "undici": "7.30.1",
     "basic-ftp": "6.2.4",
     "glob@^10": "14.0.6",
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.1",
+    "css-what": "^8.1.0"
   }
 }
